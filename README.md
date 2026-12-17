@@ -6,7 +6,7 @@ Un jeu d'action et de survie en arène 3D développé avec **Godot Engine**. Aff
 
 ## 🎮 Jouer en ligne (Solo vs Bots)
 Jouez directement depuis votre navigateur sans rien installer :
-👉 **[Lancer le jeu dans le navigateur](https://github.io)**
+👉 **[Lancer le jeu dans le navigateur](https://Experimentalcreator.github.io/Arena-3d)**
 
 *(Note : Le mode multijoueur en ligne n'est pas disponible sur la version navigateur, utilisez la version Windows ci-dessous pour jouer à plusieurs).*
 
